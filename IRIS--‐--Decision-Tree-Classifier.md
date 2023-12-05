@@ -1,7 +1,7 @@
 ## Decision Tree Classifier (의사결정나무 분류기)
 
 
-### **의사결정나무의 주요 특징**
+### ***의사결정나무의 주요 특징***
 
 1. *분할 기준(Feature Selection):* Decision Tree는 데이터를 분할하는 데 사용할 최적의 기준을 찾아야 합니다. 이를 위해 각 분할에서 정보 이득(Information Gain)이나 지니 불순도(Gini Impurity)와 같은 지표를 사용한다.
 
