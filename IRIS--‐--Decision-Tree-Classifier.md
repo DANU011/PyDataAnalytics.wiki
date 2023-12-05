@@ -44,7 +44,7 @@ Decision Tree는 의료 진단, 금융 예측, 고객 분류 등 다양한 분�
 
 정보 이득은 엔트로피(불확실성의 정도를 나타내는 지표)의 감소량으로 정의됩니다. 엔트로피가 감소할수록 정보 이득이 커집니다. 수학적으로는 다음과 같이 표현됩니다.
 
-![Information Gain](https://latex.codecogs.com/svg.latex?\dpi{200}&bg_white&color_black&space=2em&\text{Information%20Gain}%20=%20\text{Entropy(parent)}%20-%20\sum_{i=1}^{k}%20\frac{|S_i|}{|S|}%20\cdot%20\text{Entropy}(S_i))
+![Information Gain](https://latex.codecogs.com/svg.latex?%5Cdpi%7B200%7D&bg=white&color=black&space=2em&\text{Information%20Gain}%20=%20\text{Entropy(parent)}%20-%20\sum_{i=1}^{k}%20\frac{|S_i|}{|S|}%20\cdot%20\text{Entropy}(S_i))
 
 여기서:
 - ![Entropy(parent)](https://latex.codecogs.com/svg.latex?Entropy(parent))는 부모 노드의 엔트로피를 나타냅니다.
@@ -59,11 +59,10 @@ Decision Tree는 의료 진단, 금융 예측, 고객 분류 등 다양한 분�
 
 지니 불순도는 다음과 같이 계산됩니다.
 
-![Gini Impurity](https://latex.codecogs.com/svg.latex?\dpi{200}&bg_white&color_black&space=2em&\text{Gini%20Impurity}%20=%201%20-%20\sum_{i=1}^{k}%20(p_i)^2)
+![Gini Impurity](https://latex.codecogs.com/svg.latex?%5Cdpi%7B200%7D&bg=white&color=black&space=2em&\text{Gini%20Impurity}%20=%201%20-%20\sum_{i=1}^{k}%20(p_i)^2)
 
 여기서:
 - ![k](https://latex.codecogs.com/svg.latex?k)는 클래스의 수를 나타냅니다.
 - ![p_i](https://latex.codecogs.com/svg.latex?p_i)는 데이터가 클래스 ![i](https://latex.codecogs.com/svg.latex?i)에 속할 확률을 나타냅니다.
 
 정보 이득과 지니 불순도는 모두 Decision Tree에서 어떻게 데이터를 분할할지 결정하는 중요한 기준 중 하나로 사용됩니다.
-
