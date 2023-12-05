@@ -42,11 +42,10 @@ Decision Tree는 의료 진단, 금융 예측, 고객 분류 등 다양한 분�
 주어진 데이터를 분할하면서 얼마나 많은 정보가 효과적으로 얻어지는지를 나타낸다.   
 정보 이득이 크면 해당 분할이 더 유용하다고 판단한다.  
 
-
 정보 이득은 엔트로피(불확실성의 정도를 나타내는 지표)의 감소량으로 정의된다.  
 엔트로피가 감소할수록 정보 이득이 커진다. 수학적으로는 다음과 같이 표현된다.  
 
-\[ \text{Information Gain} = \text{Entropy(parent)} - \sum_{i=1}^{k} \frac{|S_i|}{|S|} \cdot \text{Entropy}(S_i) \]
+\text{Information Gain} = \text{Entropy(parent)} - \sum_{i=1}^{k} \frac{|S_i|}{|S|} \cdot \text{Entropy}(S_i) \]
 
 여기서 :  
 - \(\text{Entropy(parent)}\)는 부모 노드의 엔트로피를 나타낸다.  
