@@ -45,7 +45,7 @@ Decision Tree는 의료 진단, 금융 예측, 고객 분류 등 다양한 분�
 정보 이득은 엔트로피(불확실성의 정도를 나타내는 지표)의 감소량으로 정의된다.  
 엔트로피가 감소할수록 정보 이득이 커진다. 수학적으로는 다음과 같이 표현된다.  
 
-\text{Information Gain} = \text{Entropy(parent)} - \sum_{i=1}^{k} \frac{|S_i|}{|S|} \cdot \text{Entropy}(S_i) \]
+![Information Gain](https://latex.codecogs.com/svg.latex?%5Ctext%7BInformation%20Gain%7D%20%3D%20%5Ctext%7BEntropy(parent)%7D%20-%20%5Csum_%7Bi%3D1%7D%5E%7Bk%7D%20%5Cfrac%7B%7CS_i%7C%7D%7B%7CS%7C%7D%20%5Ccdot%20%5Ctext%7BEntropy%7D(S_i))
 
 여기서 :  
 - \(\text{Entropy(parent)}\)는 부모 노드의 엔트로피를 나타낸다.  
