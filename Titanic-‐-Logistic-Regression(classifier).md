@@ -75,3 +75,33 @@ pd.get_dummies(train, columns=['Embarked'], drop_first=True)
 
 * 첫 번째 더미 변수를 제거하는 것은 선형 종속성을 없애고, 모델이 더 안정적으로 계수를 추정하도록 돕는다. 그렇게 함으로써 회귀 분석 모델의 예측 성능을 향상시키고, 통계적인 해석이 더 쉬워지게 된다.
 
+## statsmodels
+statsmodels는 통계 모델링을 위한 Python 라이브러리 중 하나이다. statsmodels.api 모듈은 여러 통계 모델을 구축하고 통계 분석을 수행하는 데 사용되는 클래스와 함수를 제공한다. 주로 회귀 분석, 시계열 분석, 비모수적 통계, 그리고 다양한 통계적 검정에 활용된다.
+
+예를 들어, 선형 회귀 분석을 수행하려면 OLS 클래스를 사용할 수 있다. 아래는 간단한 예제이다:
+
+```python
+Copy code
+import statsmodels.api as sm
+import numpy as np
+
+# 가상의 데이터 생성
+np.random.seed(42)
+X = np.random.rand(100, 2)
+y = 2 * X[:, 0] + 3 * X[:, 1] + 0.5 * np.random.randn(100)
+
+# 상수 항을 추가
+X = sm.add_constant(X)
+
+# OLS 모델 구축
+model = sm.OLS(y, X)
+
+# 모델 피팅
+results = model.fit()
+
+# 결과 요약
+print(results.summary())
+```
+위 코드에서는 statsmodels를 사용하여 가상의 선형 회귀 모델을 만들고 피팅한 후 결과를 출력하는 간단한 예제를 보여준다. OLS는 최소제곱법(Ordinary Least Squares)을 사용한 선형 회귀 모델을 나타내며, fit() 메서드를 통해 모델을 피팅하고 결과를 얻을 수 있다.
+
+statsmodels는 다양한 통계 모델링과 검정을 지원하므로 분석에 따라 필요한 클래스와 함수를 선택하여 활용할 수 있다.
