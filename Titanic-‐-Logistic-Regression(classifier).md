@@ -31,7 +31,7 @@ print("원본 데이터 클래스 분포:", pd.Series(y).value_counts())
 print("오버샘플링 후 클래스 분포:", pd.Series(y_resampled).value_counts())
 ```
 
-## get_dummies - drop_first
+## get_dummies(drop_first = True)
 
 pd.get_dummies() 함수는 범주형 데이터를 더미(dummy) 변수로 변환하는데 사용됩니다. 더미 변수는 범주형 변수를 0 또는 1의 이진 변수로 변환한 것을 말합니다. 이때 drop_first 매개변수는 첫 번째 더미 변수를 제거할지 여부를 결정하는데, 이것이 어떤 역할을 하는지 설명하겠습니다.
 
