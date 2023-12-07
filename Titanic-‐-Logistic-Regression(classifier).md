@@ -81,7 +81,6 @@ statsmodels는 통계 모델링을 위한 Python 라이브러리 중 하나이�
 예를 들어, 선형 회귀 분석을 수행하려면 OLS 클래스를 사용할 수 있다. 아래는 간단한 예제이다:
 
 ```python
-Copy code
 import statsmodels.api as sm
 import numpy as np
 
