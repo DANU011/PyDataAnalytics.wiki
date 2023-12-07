@@ -38,7 +38,6 @@ pd.get_dummies() 함수는 범주형 데이터를 더미(dummy) 변수로 변환
 가령, 'Embarked' 열이 다음과 같은 값을 가지고 있다고 가정해 봅시다:
 
 ```plaintext
-Copy code
    Embarked
 0      C
 1      Q
